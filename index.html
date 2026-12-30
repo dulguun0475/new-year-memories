@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d25">
+  <title>Бидний бяцхан ертөнц ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">✦ бидний ертөнц</a>
+    <button class="music-button" id="musicToggle" type="button" aria-pressed="false">
+      <span id="musicIcon">♫</span> <span id="musicLabel">Ая эгшиглүүлэх</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow">ШИНЭ ЖИЛИЙН БЯЦХАН БЭЛЭГ</p>
+      <h1>Бидний дурсамж<br><span>од шиг гэрэлтэнэ.</span></h1>
+      <p class="intro">Энэ жилд үлдсэн сайхан мөчүүд, хэлэхийг хүссэн үгсээ<br class="desktop"> чамд зориулж нэг дор цуглууллаа.</p>
+      <a class="primary-button" href="#memories">Бидний дурсамжийг үзэх <span>↓</span></a>
+      <div class="scroll-note">доош гүйлгээд үргэлжлүүлээрэй</div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">БИДНИЙ БЯЦХАН ТҮҮХ</p>
+        <h2>Сэтгэлд үлдсэн <span>мөчүүд</span></h2>
+        <p>Зарим мөч зурагнаас ч илүү ихийг санагдуулдаг.</p>
+      </div>
+      <div class="memory-grid">
+        <article class="memory-card">
+          <div class="photo-frame"><img src="assets/memory-1.jpg" alt="Бидний дурсамж 1" onerror="this.parentElement.classList.add('photo-placeholder'); this.remove();"><span class="photo-number">01</span></div>
+          <div class="memory-copy"><span class="memory-date">НЭГЭН САЙХАН ӨДӨР</span><h3>Инээмсэглэл дүүрэн мөч</h3><p>Энд өөрийн хүссэн зураг, тэр өдрийн тухай богинохон дурсамжаа бичээрэй.</p></div>
+        </article>
+        <article class="memory-card featured">
+          <div class="photo-frame"><img src="assets/memory-2.jpg" alt="Бидний дурсамж 2" onerror="this.parentElement.classList.add('photo-placeholder'); this.remove();"><span class="photo-number">02</span></div>
+          <div class="memory-copy"><span class="memory-date">МИНИЙ ДУРТАЙ ДУРСАМЖ</span><h3>Мартагдашгүй агшин</h3><p>Хамтдаа өнгөрүүлсэн энгийн өдрүүд хүртэл онцгой санагддаг.</p></div>
+        </article>
+        <article class="memory-card">
+          <div class="photo-frame"><img src="assets/memory-3.jpg" alt="Бидний дурсамж 3" onerror="this.parentElement.classList.add('photo-placeholder'); this.remove();"><span class="photo-number">03</span></div>
+          <div class="memory-copy"><span class="memory-date">ДАХИН ДАВТМААР</span><h3>Дахиад ийм мөчүүд</h3><p>Ирэх жил бидэнд үүнээс ч олон сайхан дурсамж бүтээгээсэй.</p></div>
+        </article>
+      </div>
+      <p class="photo-hint">✧ Зургаа солихын тулд assets хавтас дахь memory-1.jpg, memory-2.jpg, memory-3.jpg файлуудыг өөрийн зургаар солиорой.</p>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-stars">✧　✦　✧</div>
+      <p class="eyebrow">ЗӨВХӨН ЧАМД</p>
+      <h2>Нэгэн жижигхэн <span>захиа</span></h2>
+      <p class="letter-teaser">Энд чамд зориулсан хэдэн үг бий...</p>
+      <button class="envelope" id="openLetter" type="button" aria-label="Нууц захиа нээх">
+        <span class="envelope-back"></span><span class="envelope-paper">♡</span><span class="envelope-flap"></span><span class="envelope-front"></span>
+        <span class="envelope-label">НЭЭХ</span>
+      </button>
+      <p class="tap-note">Дугтуйн дээр дараарай</p>
+    </section>
+
+    <section class="wish-section section">
+      <p class="eyebrow">ШИНЭ ОНЫ ЕРӨӨЛ</p>
+      <h2>Ирэх ондоо...</h2>
+      <div class="wish-list">
+        <p><span>✦</span> Чиний хүсэл мөрөөдөл нэг нэгээрээ биелээсэй.</p>
+        <p><span>✦</span> Өдөр бүр чинь инээмсэглэх шалтгаантай байгаасай.</p>
+        <p><span>✦</span> Шинэ он чамд аз жаргал, амар амгаланг авчраасай.</p>
+      </div>
+      <div class="final-message">Шинэ жилийн мэнд хүргэе! <span>♡</span></div>
+      <p class="signature">Чамд зориулж, хайраар.</p>
+    </section>
+  </main>
+
+  <footer>Хамгийн сайхан дурсамжууд цаашдаа ч үргэлжилнэ. ✨</footer>
+
+  <dialog id="letterDialog" class="letter-dialog">
+    <button class="close-dialog" id="closeLetter" aria-label="Хаах" type="button">×</button>
+    <div class="dialog-sparkle">✦</div>
+    <p class="eyebrow">МИНИЙ ЧАМД ХЭЛЭХ ҮГ</p>
+    <h2>Сайн уу, <span>миний эрхэм хүн.</span></h2>
+    <div class="letter-body">
+      <p>Энэ жилийн хамгийн сайхан зүйлсийн нэг нь чамтай холбоотой мөчүүд байлаа.</p>
+      <p>Заримдаа том зүйл хэрэггүй юм шиг санагддаг. Зүгээр л ярилцах, инээх, хамтдаа байх тэр энгийн мөчүүд л хамгийн үнэ цэнтэй байдаг.</p>
+      <p>Ирэх жил чамд олон сайхан боломж, баяр баясгалан, мартагдашгүй дурсамж авчраасай гэж хүсэж байна.</p>
+      <p>Миний амьдралд байдагт баярлалаа. Шинэ оны мэнд хүргэе. ♡</p>
+    </div>
+    <p class="letter-sign">Үргэлж сайн сайхныг хүсье ✧</p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
